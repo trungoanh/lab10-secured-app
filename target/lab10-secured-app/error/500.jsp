@@ -1,0 +1,1 @@
+<%@ page contentType="text/html;charset=UTF-8" %><!doctype html><html><body><h1>500 - Có lỗi xảy ra</h1><p>Vui lòng thử lại sau.</p><a href="${pageContext.request.contextPath}/dashboard.jsp">Về dashboard</a></body></html>

@@ -1,0 +1,3 @@
+package vn.edu.eaut.lab10.model;
+import jakarta.persistence.*;
+@Entity public class Student { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Integer id; @Column(nullable=false,unique=true) private String code; @Column(nullable=false) private String name; private String major; public Student(){} public Student(String c,String n,String m){code=c;name=n;major=m;} public Integer getId(){return id;} public String getCode(){return code;} public void setCode(String v){code=v;} public String getName(){return name;} public void setName(String v){name=v;} public String getMajor(){return major;} public void setMajor(String v){major=v;} }

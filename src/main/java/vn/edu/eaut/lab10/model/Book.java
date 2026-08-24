@@ -1,0 +1,3 @@
+package vn.edu.eaut.lab10.model;
+import jakarta.persistence.*;
+@Entity public class Book { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Integer id; @Column(nullable=false) private String title; private String author; private int quantity; public Book(){} public Book(String t,String a,int q){title=t;author=a;quantity=q;} public Integer getId(){return id;} public String getTitle(){return title;} public void setTitle(String v){title=v;} public String getAuthor(){return author;} public void setAuthor(String v){author=v;} public int getQuantity(){return quantity;} public void setQuantity(int v){quantity=v;} }

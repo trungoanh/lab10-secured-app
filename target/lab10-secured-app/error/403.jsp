@@ -1,0 +1,1 @@
+<%@ page contentType="text/html;charset=UTF-8" %><!doctype html><html><body><h1>403 - Không có quyền</h1><p>Bạn không được phép truy cập chức năng này.</p><a href="${pageContext.request.contextPath}/dashboard.jsp">Về dashboard</a></body></html>

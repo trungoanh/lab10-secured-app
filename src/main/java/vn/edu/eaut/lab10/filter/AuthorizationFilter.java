@@ -1,0 +1,3 @@
+package vn.edu.eaut.lab10.filter;
+import jakarta.servlet.*;import jakarta.servlet.http.*;import java.io.*;import vn.edu.eaut.lab10.model.*;
+public class AuthorizationFilter implements Filter {public void doFilter(ServletRequest a,ServletResponse b,FilterChain c)throws IOException,ServletException{HttpServletRequest r=(HttpServletRequest)a;HttpServletResponse s=(HttpServletResponse)b;User u=(User)r.getSession(false).getAttribute("currentUser");String p=r.getRequestURI();boolean ok=!p.contains("/admin/")||u.getRole()==Role.ADMIN;if((p.contains("/staff/")||p.contains("/module/"))&&u.getRole()==Role.USER)ok=false;if(!ok){s.sendRedirect(r.getContextPath()+"/error/403.jsp");return;}c.doFilter(a,b);}}

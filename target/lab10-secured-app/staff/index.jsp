@@ -1,0 +1,1 @@
+<%@ page contentType="text/html;charset=UTF-8" %><!doctype html><html><head><title>Nghiệp vụ</title></head><body><h1>Khu vực nghiệp vụ</h1><p>Vui lòng chọn module từ dashboard.</p><a href="${pageContext.request.contextPath}/dashboard.jsp">Về dashboard</a></body></html>

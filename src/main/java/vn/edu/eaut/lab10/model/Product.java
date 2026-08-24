@@ -1,0 +1,3 @@
+package vn.edu.eaut.lab10.model;
+import jakarta.persistence.*;
+@Entity public class Product { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Integer id; @Column(nullable=false) private String name; private double price; private int stock; public Product(){} public Product(String n,double p,int s){name=n;price=p;stock=s;} public Integer getId(){return id;} public String getName(){return name;} public void setName(String v){name=v;} public double getPrice(){return price;} public void setPrice(double v){price=v;} public int getStock(){return stock;} public void setStock(int v){stock=v;} }
